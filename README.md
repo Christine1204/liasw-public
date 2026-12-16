@@ -1,6 +1,6 @@
 # LIASW
 
-Real-time monophonic guitar-to-synthesizer plugin (**VST3** & **Standalone**) built in **C++20** and **JUCE**. LIASW extracts pitch and amplitude envelope directly from a standard guitar DI signal to drive a multi-oscillator unison synthesizer — no MIDI pickup or hexaphonic hardware required.
+Real-time monophonic guitar-to-synthesizer plugin (VST3 & Standalone) built in C++20 and JUCE. LIASW extracts pitch and amplitude envelope directly from a standard guitar DI signal to drive a multi-oscillator unison synthesizer, no MIDI pickup or hexaphonic hardware required.
 
 ---
 
@@ -8,7 +8,7 @@ Real-time monophonic guitar-to-synthesizer plugin (**VST3** & **Standalone**) bu
 
 https://github.com/user-attachments/assets/7e2da6e3-5aa9-4003-a5d5-c9715924ad24
 
-Screen recording of LIASW running in Bitwig Studio during pitch-tracking tests.
+Screen recording of LIASW running in Bitwig Studio.
 
 ---
 
@@ -30,7 +30,6 @@ Guitar DI ─┬─▶ Pitch Detector (YIN / BACF Dual / Hybrid / Drop A) ──
 - **Pitch tracking:** Standard YIN, BACF Dual, BACF Hybrid (default, drop C#) and BACF Drop A (50 Hz floor), with pick-transient masking, sensitivity gating and portamento/glide.
 - **Sound engine:** band-limited IFFT wavetables (44 tables across 11 octaves), three unison oscillators per voice (up to 8 voices), centered sub-oscillator, noise and hard sync.
 - **Dual stereo SVF filters:** independent Filter 1 / Filter 2 routing with pitch tracking, envelope bite modulation and L/R stereo spread.
-- **Plugin formats:** VST3 and Standalone, built and validated on Linux, macOS and Windows with `pluginval` (strictness level 5).
 
 ---
 
