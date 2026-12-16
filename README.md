@@ -1,14 +1,14 @@
-# Polyphonic
+# LIASW
 
-Real-time monophonic guitar-to-synthesizer plugin (**VST3** & **Standalone**) built in **C++20** and **JUCE**. Polyphonic extracts pitch and amplitude envelope directly from a standard guitar DI signal to drive a multi-oscillator unison synthesizer — no MIDI pickup or hexaphonic hardware required.
+Real-time monophonic guitar-to-synthesizer plugin (**VST3** & **Standalone**) built in **C++20** and **JUCE**. LIASW extracts pitch and amplitude envelope directly from a standard guitar DI signal to drive a multi-oscillator unison synthesizer — no MIDI pickup or hexaphonic hardware required.
 
 ---
 
 ## Demo
 
-<video src="https://github.com/user-attachments/assets/848b6be7-21f4-429b-91f8-379095103f2e" width="100%" controls></video>
+<video src="https://github.com/user-attachments/assets/7e2da6e3-5aa9-4003-a5d5-c9715924ad24" width="100%" controls></video>
 
-Screen recording of Polyphonic running in Bitwig Studio during pitch-tracking tests.
+Screen recording of LIASW running in Bitwig Studio during pitch-tracking tests.
 
 ---
 
@@ -36,7 +36,7 @@ Guitar DI ─┬─▶ Pitch Detector (YIN / BACF Dual / Hybrid / Drop A) ──
 
 ## Benchmarks
 
-Evaluated via `Polyphonic_Bench` and `Polyphonic_Profiler` (`48 kHz`, `64-sample` blocks = `1.33 ms` budget):
+Evaluated with the project's benchmark harness and profiler (`48 kHz`, `64-sample` blocks = `1.33 ms` budget):
 
 | Metric | Standard YIN | BACF Hybrid | BACF Drop A |
 |---|---:|---:|---:|
