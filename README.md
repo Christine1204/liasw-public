@@ -1,3 +1,5 @@
+# Code is not public
+
 # LIASW
 
 Real-time monophonic guitar-to-synthesizer plugin (VST3 & Standalone) built in C++20 and JUCE. LIASW extracts pitch and amplitude envelope directly from a standard guitar DI signal to drive a multi-oscillator unison synthesizer, no MIDI pickup or hexaphonic hardware required.
