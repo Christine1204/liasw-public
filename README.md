@@ -6,7 +6,7 @@ Real-time monophonic guitar-to-synthesizer plugin (**VST3** & **Standalone**) bu
 
 ## Demo
 
-<video src="https://github.com/user-attachments/assets/7e2da6e3-5aa9-4003-a5d5-c9715924ad24" width="100%" controls></video>
+https://github.com/user-attachments/assets/7e2da6e3-5aa9-4003-a5d5-c9715924ad24
 
 Screen recording of LIASW running in Bitwig Studio during pitch-tracking tests.
 
