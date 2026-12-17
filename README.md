@@ -37,11 +37,10 @@ Guitar DI ─┬─▶ Pitch Detector (YIN / BACF Dual / Hybrid / Drop A) ──
 
 ## Benchmarks
 
-Evaluated with the project's benchmark harness and profiler (`48 kHz`, `64-sample` blocks = `1.33 ms` budget):
+Evaluated with the project's benchmark harness (`<= 25 ct` = within 25 cents of the reference pitch). Guitar-TECHS uses the `allsinglenotes` + `PalmMute` takes. CPU measured in the profiler at `48 kHz`, `64-sample` blocks (`1.33 ms` budget).
 
-| Metric | Standard YIN | BACF Hybrid | BACF Drop A |
+| Metric | Standard YIN | BACF Hybrid | BACF Dual |
 |---|---:|---:|---:|
-| **GuitarSet** (180 excerpts, `<= 25 ct`) | 88.1% | 89.0% | 88.1% |
-| **LIASW** Drop-C# DI (`<= 25 ct`) | 92.3% | 90.1% | 90.4% |
-| **CPU Load** (880 Hz sustained) | `147.7 µs` | `14.3 µs` | — |
-| **Cold-Start Latency** (`>= 69 Hz`) | `11.73 ms` | `12.80 ms` | `13.20 ms` |
+| **Guitar-TECHS** (`<= 25 ct`) | 99.6% | 99.5% | 97.5% |
+| **LIASW** Drop-C# DI (`<= 25 ct`) | 92.3% | 93.0% | 78.3% |
+| **CPU Load** (880 Hz sustained) | `11.92%` (`158.9 µs`) | `1.55%` (`20.7 µs`) | `1.88%` (`25.1 µs`) |
