@@ -6,7 +6,7 @@ Real-time guitar-to-synthesizer VST and standalone built with JUCE. LIASW extrac
 
 ## Demo
 
-https://github.com/user-attachments/assets/c83cb3c8-3abc-4f39-bbfa-18715787ef34
+https://github.com/user-attachments/assets/d55581ed-ec34-4cfa-b4f8-db5b50e14780
 
 [LIASW Showcase on YouTube](https://youtu.be/bZYP3W8zWeM)
 
