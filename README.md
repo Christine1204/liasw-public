@@ -24,8 +24,6 @@ https://github.com/user-attachments/assets/d55581ed-ec34-4cfa-b4f8-db5b50e14780
 
 ## Benchmarks
 
-Datasets used: LIASW, Guitar-TECHS
-
 | Metric | Bass & Low Guitar | Standard | Rabea X |
 |---|---:|---:|---:|
 | **<= 25 ct (all 38 clips)** | 82.6% | 82.1% | 81.1% |
@@ -33,6 +31,8 @@ Datasets used: LIASW, Guitar-TECHS
 | **<= 25 ct (3 solo clips)** | 42.7% | 44.6% | 43.5% |
 | **Octave errors** | 11.8% | 11.0% | 9.4% |
 | **Dropouts** | 2.64% | 0.45% | 0.13% |
+
+Datasets used: LIASW (custom dataset, to be open sourced), Guitar-TECHS
 
 ---
 
