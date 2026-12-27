@@ -24,7 +24,7 @@ https://github.com/user-attachments/assets/d55581ed-ec34-4cfa-b4f8-db5b50e14780
 
 ## Benchmarks
 
-| Metric | Standard YIN | BACF Hybrid | Rabea X |
+| Metric | Bass & Low Guitar | Standard | Rabea X |
 |---|---:|---:|---:|
 | **<= 25 ct (all 38 clips)** | 82.6% | 82.1% | 81.1% |
 | **<= 25 ct (35 monophonic clips)** | 95.5% | 95.3% | 94.3% |
