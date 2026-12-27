@@ -32,7 +32,7 @@ https://github.com/user-attachments/assets/d55581ed-ec34-4cfa-b4f8-db5b50e14780
 | **Octave errors** | 11.8% | 11.0% | 9.4% |
 | **Dropouts** | 2.64% | 0.45% | 0.13% |
 
-Datasets used: LIASW (custom dataset, to be open sourced), Guitar-TECHS
+Datasets used: LIASW (custom dataset), Guitar-TECHS
 
 ---
 
