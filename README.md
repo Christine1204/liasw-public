@@ -1,6 +1,6 @@
 # LIASW
 
-Real-time guitar-to-synthesizer plugin (VST3 & Standalone) built in C++20 and JUCE. LIASW extracts pitch and amplitude envelope directly from a standard guitar DI signal to drive a multi-oscillator unison synthesizer — no MIDI pickup or hexaphonic hardware required.
+Real-time guitar-to-synthesizer plugin (VST3 & Standalone) built in C++20 and JUCE. LIASW extracts pitch and amplitude envelope directly from a standard guitar DI signal to drive a synthesizer. No MIDI involved in the process.
 
 ---
 
@@ -12,27 +12,34 @@ Highlight from the full [LIASW Showcase on YouTube](https://youtu.be/bZYP3W8zWeM
 
 ---
 
+## Architecture
+
+Guitar input → Pitch detector → Voice allocator → Oscillators → Filters
+
+---
+
 ## Highlights
 
-- **Input conditioning:** An Evenness control and automatic input conditioning keep pitch tracking stable across quiet and loud playing.
-- **Pitch tracking:** Standard YIN, BACF Hybrid (50 Hz floor, covers Drop A), and ML Poly polyphonic mode. Includes Pick Noise Guard, Stable ↔ Faithful Pitch Tracking response, and Pitch Glide.
-- **Sound engine:** Band-limited mipmapped Sine / Triangle / Saw / Square oscillators, three unison oscillators with up to 8 voices each, and a centered sub-oscillator (`-1` / `-2` octaves).
-- **Dual stereo SVF filters:** Independent Filter 1 / Filter 2 routing with pitch tracking, envelope bite modulation, and L/R stereo spread.
-- **Always-on envelope following:** Synth loudness follows the guitar with Attack / Release, and an Evenness control tames pick attacks and lifts quiet tails. Output is fixed at unity master level.
-- **CI validated:** Automated cross-platform builds (Linux, macOS, Windows) verified with `pluginval` (strictness level 5).
+- **Pitch tracking:** Two algorithms — one for bass and low guitar, and one for guitar down to Drop A that's much faster in performance and accuracy.
+- **Neural engine:** Detects polyphonic input in less than 10 ms.
+- **Sound engine:** Three oscillators and a sub oscillator, along with two filters with many modulation options based on the guitar input.
+- **Envelope following:** Per string in polyphonic mode.
+- **Platforms:** Builds for Linux (first-class support), Windows, and macOS (untested).
 
 ---
 
 ## Benchmarks
 
-Evaluated with the project's benchmark harness (`<= 25 ct` = within 25 cents of the reference pitch). Guitar-TECHS uses the `allsinglenotes` + `PalmMute` takes (4 takes, 119,404 voiced frames). LIASW uses 157 drop-C# DI clips (48,332 voiced frames) against a SWIPE reference.
-
-| Metric | Standard YIN | BACF Hybrid |
-|---|---:|---:|
-| **Guitar-TECHS** (`<= 25 ct`) | 99.5% | 99.4% |
-| **LIASW** Drop-C# DI (`<= 25 ct`) | 91.4% | 93.3% |
-
-ML Poly is a polyphonic tracker and is not scored by the monophonic benchmark harness.
+| Metric | Standard YIN | BACF Hybrid | Rabea X |
+|---|---:|---:|---:|
+| **<= 25 ct (all 38 clips)** | 82.6% | 82.1% | 81.1% |
+| **<= 25 ct (35 monophonic clips)** | 95.5% | 95.3% | 94.3% |
+| **<= 25 ct (3 solo clips)** | 42.7% | 44.6% | 43.5% |
+| **Median abs error** | 3.44 ct | 3.09 ct | 2.97 ct |
+| **Mean abs error** | 233.8 ct | 228.4 ct | 180.8 ct |
+| **P95 abs error** | 325.9 ct | 275.5 ct | 267.7 ct |
+| **Octave errors** | 11.8% | 11.0% | 9.4% |
+| **Dropouts** | 2.64% | 0.45% | 0.13% |
 
 ---
 
