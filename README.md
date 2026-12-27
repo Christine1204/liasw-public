@@ -2,15 +2,11 @@
 
 Real-time guitar-to-synthesizer VST and standalone built with JUCE. LIASW extracts pitch and amplitude envelope directly from a standard guitar DI signal to drive a synthesizer. No MIDI involved in the process.
 
----
-
 ## Demo
 
 https://github.com/user-attachments/assets/2b9deebb-993d-4bda-b915-b9897d55f425
 
 [LIASW Showcase on YouTube](https://youtu.be/bZYP3W8zWeM)
-
----
 
 ## Highlights
 
@@ -19,8 +15,6 @@ https://github.com/user-attachments/assets/2b9deebb-993d-4bda-b915-b9897d55f425
 - **Sound engine:** Three oscillators and a sub oscillator, along with two filters with many modulation options based on the guitar input.
 - Envelope following per string in polyphonic mode
 - **Platforms:** Builds for Linux (first-class support), Windows, and macOS (untested).
-
----
 
 ## Benchmarks
 
@@ -33,8 +27,6 @@ https://github.com/user-attachments/assets/2b9deebb-993d-4bda-b915-b9897d55f425
 | **Dropouts** | 2.64% | 0.45% | 0.13% |
 
 Datasets used: LIASW (custom dataset), Guitar-TECHS
-
----
 
 ## Licensing
 
